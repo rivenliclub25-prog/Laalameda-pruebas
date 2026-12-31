@@ -1,0 +1,2433 @@
+{
+  "promos": [
+    {
+      "id": "canjea",
+      "fin": null,
+      "tipo": "obsequio",
+      "items": [],
+      "orden": 0,
+      "inicio": "2026-11-28T13:00:00+00:00",
+      "nombre": "Cafecito Gratis",
+      "franjas": [
+        "nuevos-socios"
+      ],
+      "hora_fin": null,
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": true,
+      "contenidos": [],
+      "descripcion": null,
+      "dias_semana": null,
+      "hora_inicio": null,
+      "descuento_pct": null,
+      "texto_horario": "Todos los días",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 0
+    },
+    {
+      "id": "desayuno-dulce",
+      "fin": null,
+      "tipo": "pack",
+      "items": [
+        {
+          "cantidad": 1,
+          "product_id": 2
+        },
+        {
+          "cantidad": 1,
+          "product_id": 234
+        }
+      ],
+      "orden": 1,
+      "inicio": null,
+      "nombre": "Desayuno dulce",
+      "franjas": [
+        "mananas"
+      ],
+      "hora_fin": "13:00:00",
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "Café con leche",
+        "Donut o 2 churros"
+      ],
+      "descripcion": "Para empezar el día con algo dulce.",
+      "dias_semana": null,
+      "hora_inicio": "08:00:00",
+      "descuento_pct": null,
+      "texto_horario": "Todos los días · hasta las 13:00",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 250
+    },
+    {
+      "id": "desayuno-alameda",
+      "fin": null,
+      "tipo": "pack",
+      "items": [
+        {
+          "cantidad": 1,
+          "product_id": 2
+        },
+        {
+          "cantidad": 1,
+          "product_id": 12
+        }
+      ],
+      "orden": 2,
+      "inicio": null,
+      "nombre": "Desayuno Alameda",
+      "franjas": [
+        "mananas"
+      ],
+      "hora_fin": "13:00:00",
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "Café con leche",
+        "Montadito de bacon y queso"
+      ],
+      "descripcion": "El desayuno de la casa.",
+      "dias_semana": null,
+      "hora_inicio": "08:00:00",
+      "descuento_pct": null,
+      "texto_horario": "Todos los días · hasta las 13:00",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 350
+    },
+    {
+      "id": "previa-alameda",
+      "fin": null,
+      "tipo": "pack",
+      "items": [
+        {
+          "cantidad": 4,
+          "product_id": 17
+        },
+        {
+          "cantidad": 2,
+          "product_id": 76
+        },
+        {
+          "cantidad": 2,
+          "product_id": 79
+        }
+      ],
+      "orden": 4,
+      "inicio": null,
+      "nombre": "Previa Alameda",
+      "franjas": [
+        "noche",
+        "universitarios"
+      ],
+      "hora_fin": "03:00:00",
+      "personas": 4,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "4 cañones Estrella",
+        "2 empanadas",
+        "2 tostas de jamón"
+      ],
+      "descripcion": "La previa para 4.",
+      "dias_semana": null,
+      "hora_inicio": "14:00:00",
+      "descuento_pct": null,
+      "texto_horario": "Todos los días · desde las 14:00",
+      "visible_hasta": null,
+      "mensaje_reserva": "Hola, quiero reservar para 4 con la Previa Alameda",
+      "precio_centimos": 1600
+    },
+    {
+      "id": "cana-y-pincho",
+      "fin": null,
+      "tipo": "pack",
+      "items": [
+        {
+          "cantidad": 1,
+          "product_id": 15
+        },
+        {
+          "cantidad": 1,
+          "product_id": 76
+        }
+      ],
+      "orden": 5,
+      "inicio": null,
+      "nombre": "Caña y pincho",
+      "franjas": [
+        "tarde"
+      ],
+      "hora_fin": "03:00:00",
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "Caña",
+        "Empanada o tosta de jamón"
+      ],
+      "descripcion": "Una caña con un pincho de la casa.",
+      "dias_semana": null,
+      "hora_inicio": "14:00:00",
+      "descuento_pct": null,
+      "texto_horario": "Todos los días · desde las 14:00",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 350
+    },
+    {
+      "id": "ipa-y-pincho",
+      "fin": null,
+      "tipo": "pack",
+      "items": [
+        {
+          "cantidad": 1,
+          "product_id": 22
+        },
+        {
+          "cantidad": 1,
+          "product_id": 76
+        }
+      ],
+      "orden": 10,
+      "inicio": null,
+      "nombre": "IPA y pincho",
+      "franjas": [
+        "tarde"
+      ],
+      "hora_fin": "03:00:00",
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "IPA",
+        "Empanada o tosta de jamón"
+      ],
+      "descripcion": "Nuestra IPA con un pincho de la casa.",
+      "dias_semana": null,
+      "hora_inicio": "14:00:00",
+      "descuento_pct": 18,
+      "texto_horario": "Todos los días · desde las 14:00",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 450
+    },
+    {
+      "id": "radler-chichas",
+      "fin": null,
+      "tipo": "pack",
+      "items": [
+        {
+          "cantidad": 1,
+          "product_id": 23
+        },
+        {
+          "cantidad": 1,
+          "product_id": 229
+        }
+      ],
+      "orden": 20,
+      "inicio": null,
+      "nombre": "Radler + chichas",
+      "franjas": [
+        "tarde"
+      ],
+      "hora_fin": "03:00:00",
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "Lemon Radler",
+        "Chichas"
+      ],
+      "descripcion": "Refrescante y con su picoteo.",
+      "dias_semana": null,
+      "hora_inicio": "14:00:00",
+      "descuento_pct": 40,
+      "texto_horario": "Todos los días · desde las 14:00",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 300
+    },
+    {
+      "id": "merienda-alameda",
+      "fin": null,
+      "tipo": "pack",
+      "items": [
+        {
+          "cantidad": 1,
+          "product_id": 68
+        },
+        {
+          "cantidad": 1,
+          "product_id": 75
+        }
+      ],
+      "orden": 30,
+      "inicio": null,
+      "nombre": "Merienda Alameda",
+      "franjas": [
+        "tarde"
+      ],
+      "hora_fin": "03:00:00",
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "Nestea",
+        "Sándwich o empanada"
+      ],
+      "descripcion": "Tu merienda de la tarde.",
+      "dias_semana": null,
+      "hora_inicio": "14:00:00",
+      "descuento_pct": 11,
+      "texto_horario": "Todos los días · desde las 14:00",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 400
+    },
+    {
+      "id": "ronda-3-copas",
+      "fin": null,
+      "tipo": "pack",
+      "items": [],
+      "orden": 40,
+      "inicio": null,
+      "nombre": "Ronda de 3 copas",
+      "franjas": [
+        "noche"
+      ],
+      "hora_fin": "03:00:00",
+      "personas": 3,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "3 copas estándar"
+      ],
+      "descripcion": "Tres copas estándar para la mesa.",
+      "dias_semana": null,
+      "hora_inicio": "14:00:00",
+      "descuento_pct": null,
+      "texto_horario": "Todos los días · desde las 14:00",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 1800
+    },
+    {
+      "id": "cubo-mahou-chichas",
+      "fin": null,
+      "tipo": "pack",
+      "items": [
+        {
+          "cantidad": 6,
+          "product_id": 224
+        },
+        {
+          "cantidad": 1,
+          "product_id": 229
+        }
+      ],
+      "orden": 50,
+      "inicio": null,
+      "nombre": "Cubo Mahou + chichas",
+      "franjas": [
+        "noche"
+      ],
+      "hora_fin": "03:00:00",
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "6 quintos Mahou",
+        "Ración de chichas"
+      ],
+      "descripcion": "Para compartir.",
+      "dias_semana": null,
+      "hora_inicio": "14:00:00",
+      "descuento_pct": null,
+      "texto_horario": "Todos los días · desde las 14:00",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 1000
+    },
+    {
+      "id": "cubo-mahou-xl-chichas",
+      "fin": null,
+      "tipo": "pack",
+      "items": [
+        {
+          "cantidad": 10,
+          "product_id": 224
+        },
+        {
+          "cantidad": 1,
+          "product_id": 229
+        }
+      ],
+      "orden": 51,
+      "inicio": null,
+      "nombre": "Cubo Mahou XL + chichas",
+      "franjas": [
+        "noche"
+      ],
+      "hora_fin": "03:00:00",
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "10 quintos Mahou",
+        "Ración de chichas"
+      ],
+      "descripcion": "Para el grupo.",
+      "dias_semana": null,
+      "hora_inicio": "14:00:00",
+      "descuento_pct": null,
+      "texto_horario": "Todos los días · desde las 14:00",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 1500
+    },
+    {
+      "id": "cubo-estrella",
+      "fin": null,
+      "tipo": "pack",
+      "items": [
+        {
+          "cantidad": 6,
+          "product_id": 19
+        }
+      ],
+      "orden": 52,
+      "inicio": null,
+      "nombre": "Cubo Estrella",
+      "franjas": [
+        "noche"
+      ],
+      "hora_fin": "03:00:00",
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": false,
+      "contenidos": [
+        "6 botellines Estrella Galicia"
+      ],
+      "descripcion": "Para compartir.",
+      "dias_semana": null,
+      "hora_inicio": "14:00:00",
+      "descuento_pct": null,
+      "texto_horario": "Todos los días · desde las 14:00",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 1000
+    },
+    {
+      "id": "bienvenido-con-chupito",
+      "fin": null,
+      "tipo": "obsequio",
+      "items": [],
+      "orden": 1000,
+      "inicio": null,
+      "nombre": "Chupito de Bienvenida",
+      "franjas": [
+        "nuevos-socios"
+      ],
+      "hora_fin": null,
+      "personas": null,
+      "exclusiva": false,
+      "solo_club": true,
+      "contenidos": [
+        "Chupito"
+      ],
+      "descripcion": "Canjea este chupito solo si estas registrado en el club de la Alameda",
+      "dias_semana": null,
+      "hora_inicio": null,
+      "descuento_pct": null,
+      "texto_horario": "Todos los días",
+      "visible_hasta": null,
+      "mensaje_reserva": null,
+      "precio_centimos": 0
+    }
+  ],
+  "franjas": [
+    {
+      "id": "mananas",
+      "orden": 1,
+      "nombre": "☕ Mañanas",
+      "publico": "Vecinos y trabajadores"
+    },
+    {
+      "id": "tarde",
+      "orden": 2,
+      "nombre": "🍺 Tarde",
+      "publico": "Parejas y compañeros"
+    },
+    {
+      "id": "noche",
+      "orden": 3,
+      "nombre": "🌙 Noche",
+      "publico": "Grupos"
+    },
+    {
+      "id": "fin-de-semana",
+      "orden": 4,
+      "nombre": "🥂 Fin de semana",
+      "publico": "Planes de sábado y domingo"
+    },
+    {
+      "id": "universitarios",
+      "orden": 5,
+      "nombre": "🎓 Universitarios",
+      "publico": "Estudiantes"
+    },
+    {
+      "id": "nuevos-socios",
+      "orden": 16,
+      "nombre": "Bienvenidos al club",
+      "publico": "Promos para canjear los nuevos socios del club."
+    }
+  ],
+  "version": 1,
+  "productos": [
+    {
+      "id": 1,
+      "orden": 0,
+      "nombre": "Solo",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Café de especialidad, 100% origen colombiano",
+      "recomendado": false,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 190
+    },
+    {
+      "id": 11,
+      "orden": 0,
+      "nombre": "Lomo y queso",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "montaditos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 50,
+      "orden": 0,
+      "nombre": "Godello",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Blanco",
+      "recomendado": false,
+      "categoria_id": "vinos",
+      "pide_refresco": false,
+      "precio_centimos": 350
+    },
+    {
+      "id": 57,
+      "orden": 0,
+      "nombre": "Coca-Cola",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 85,
+      "orden": 0,
+      "nombre": "Membresía Oficina (30 días)",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "1 café al día de lunes a viernes de 10 a 12 h durante 30 días. Se cobra con el socio asignado a la cuenta.",
+      "recomendado": false,
+      "categoria_id": "membresias",
+      "pide_refresco": false,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 2,
+      "orden": 1,
+      "nombre": "Con leche",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Café de especialidad, 100% origen colombiano",
+      "recomendado": false,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 12,
+      "orden": 1,
+      "nombre": "Bacon y queso",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "montaditos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 51,
+      "orden": 1,
+      "nombre": "Verdejo",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Blanco",
+      "recomendado": false,
+      "categoria_id": "vinos",
+      "pide_refresco": false,
+      "precio_centimos": 300
+    },
+    {
+      "id": 58,
+      "orden": 1,
+      "nombre": "Coca-Cola Zero",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 3,
+      "orden": 2,
+      "nombre": "Cortado",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Espresso con leche",
+      "recomendado": false,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 190
+    },
+    {
+      "id": 13,
+      "orden": 2,
+      "nombre": "Lomo y pimiento",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "montaditos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 52,
+      "orden": 2,
+      "nombre": "Ribera",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Tinto",
+      "recomendado": false,
+      "categoria_id": "vinos",
+      "pide_refresco": false,
+      "precio_centimos": 300
+    },
+    {
+      "id": 59,
+      "orden": 2,
+      "nombre": "Coca-Cola Zero Zero",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 4,
+      "orden": 3,
+      "nombre": "Irish Coffee",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Café con nata",
+      "recomendado": true,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 500
+    },
+    {
+      "id": 14,
+      "orden": 3,
+      "nombre": "Pan unidad",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "montaditos",
+      "pide_refresco": false,
+      "precio_centimos": 50
+    },
+    {
+      "id": 53,
+      "orden": 3,
+      "nombre": "Toro",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Tinto",
+      "recomendado": false,
+      "categoria_id": "vinos",
+      "pide_refresco": false,
+      "precio_centimos": 350
+    },
+    {
+      "id": 60,
+      "orden": 3,
+      "nombre": "Fanta Naranja",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 54,
+      "orden": 4,
+      "nombre": "Rioja",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Tinto",
+      "recomendado": false,
+      "categoria_id": "vinos",
+      "pide_refresco": false,
+      "precio_centimos": 300
+    },
+    {
+      "id": 61,
+      "orden": 4,
+      "nombre": "Fanta Limón",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 55,
+      "orden": 5,
+      "nombre": "Tinto de verano",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "vinos",
+      "pide_refresco": false,
+      "precio_centimos": 350
+    },
+    {
+      "id": 62,
+      "orden": 5,
+      "nombre": "Fuze Limón",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 56,
+      "orden": 6,
+      "nombre": "Vermut Izaguirre",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Blanco o Rosso",
+      "recomendado": false,
+      "categoria_id": "vinos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 63,
+      "orden": 6,
+      "nombre": "Tónica",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 64,
+      "orden": 7,
+      "nombre": "Aquarius",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 65,
+      "orden": 8,
+      "nombre": "Aquarius Naranja",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 66,
+      "orden": 9,
+      "nombre": "Agua",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 5,
+      "orden": 10,
+      "nombre": "Patatas",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Bravas / alioli",
+      "recomendado": false,
+      "categoria_id": "pinchos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 15,
+      "orden": 10,
+      "nombre": "Caña",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Estrella, 25cl",
+      "recomendado": false,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 25,
+      "orden": 10,
+      "nombre": "Beefeater",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 47,
+      "orden": 10,
+      "nombre": "Bailey's",
+      "disponible": true,
+      "seccion_id": "copas-otros",
+      "descripcion": "Solo / con hielo",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 350
+    },
+    {
+      "id": 67,
+      "orden": 10,
+      "nombre": "Zumo",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Piña, naranja o melocotón",
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 157,
+      "orden": 10,
+      "nombre": "Gordon's (uni)",
+      "disponible": true,
+      "seccion_id": "copas-promo",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 450
+    },
+    {
+      "id": 188,
+      "orden": 10,
+      "nombre": "5th",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 210,
+      "orden": 10,
+      "nombre": "BW",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 223,
+      "orden": 10,
+      "nombre": "Beefeater 0.0",
+      "disponible": true,
+      "seccion_id": "copas-sin-alcohol",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 600
+    },
+    {
+      "id": 71,
+      "orden": 13,
+      "nombre": "Colacao",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Esta rico",
+      "recomendado": false,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 220
+    },
+    {
+      "id": 16,
+      "orden": 20,
+      "nombre": "Caña 1906",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 48,
+      "orden": 20,
+      "nombre": "Chupito licor de café",
+      "disponible": true,
+      "seccion_id": "copas-otros",
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 200
+    },
+    {
+      "id": 68,
+      "orden": 20,
+      "nombre": "Nestea",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Lata",
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 158,
+      "orden": 20,
+      "nombre": "Larios (uni)",
+      "disponible": true,
+      "seccion_id": "copas-promo",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 450
+    },
+    {
+      "id": 167,
+      "orden": 20,
+      "nombre": "Gordon's",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 189,
+      "orden": 20,
+      "nombre": "5th Floral",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 211,
+      "orden": 20,
+      "nombre": "Fifty Pounds",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 73,
+      "orden": 23,
+      "nombre": "Té",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "cualquiera",
+      "recomendado": false,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 150
+    },
+    {
+      "id": 17,
+      "orden": 30,
+      "nombre": "Cañón",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Estrella, 31cl",
+      "recomendado": false,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 300
+    },
+    {
+      "id": 29,
+      "orden": 30,
+      "nombre": "Larios",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 49,
+      "orden": 30,
+      "nombre": "Licor de hierbas",
+      "disponible": true,
+      "seccion_id": "copas-otros",
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 200
+    },
+    {
+      "id": 74,
+      "orden": 30,
+      "nombre": "Agua con gas",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "refrescos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 159,
+      "orden": 30,
+      "nombre": "Rives Pink (uni)",
+      "disponible": true,
+      "seccion_id": "copas-promo",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 450
+    },
+    {
+      "id": 190,
+      "orden": 30,
+      "nombre": "Beefeater Black",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 212,
+      "orden": 30,
+      "nombre": "Gold 999,9",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 225,
+      "orden": 33,
+      "nombre": "Té negro",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 150
+    },
+    {
+      "id": 8,
+      "orden": 40,
+      "nombre": "Mini burguer",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "pinchos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 18,
+      "orden": 40,
+      "nombre": "Cañón 1906",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 300
+    },
+    {
+      "id": 69,
+      "orden": 40,
+      "nombre": "Copa de bienvenida",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": true,
+      "categoria_id": "31-de-octubre",
+      "pide_refresco": false,
+      "precio_centimos": 0
+    },
+    {
+      "id": 80,
+      "orden": 40,
+      "nombre": "sol y sombra",
+      "disponible": true,
+      "seccion_id": "copas-otros",
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 350
+    },
+    {
+      "id": 160,
+      "orden": 40,
+      "nombre": "Arehucas (uni)",
+      "disponible": true,
+      "seccion_id": "copas-promo",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 450
+    },
+    {
+      "id": 168,
+      "orden": 40,
+      "nombre": "Larios 12",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 191,
+      "orden": 40,
+      "nombre": "Berry Pickers",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 213,
+      "orden": 40,
+      "nombre": "G'Vine",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 226,
+      "orden": 43,
+      "nombre": "Té verde",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 150
+    },
+    {
+      "id": 19,
+      "orden": 50,
+      "nombre": "Botellín",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Estrella, 25cl",
+      "recomendado": false,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 26,
+      "orden": 50,
+      "nombre": "Bombay",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 161,
+      "orden": 50,
+      "nombre": "Cachaça (uni)",
+      "disponible": true,
+      "seccion_id": "copas-promo",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 450
+    },
+    {
+      "id": 169,
+      "orden": 50,
+      "nombre": "Master's Pink",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 214,
+      "orden": 50,
+      "nombre": "Nº3",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 227,
+      "orden": 53,
+      "nombre": "Té menta poleo",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 150
+    },
+    {
+      "id": 20,
+      "orden": 60,
+      "nombre": "Botellín Estrella sin gluten",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 300
+    },
+    {
+      "id": 30,
+      "orden": 60,
+      "nombre": "Hendrick's",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": true,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 72,
+      "orden": 60,
+      "nombre": "racion",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "pinchos",
+      "pide_refresco": false,
+      "precio_centimos": 500
+    },
+    {
+      "id": 162,
+      "orden": 60,
+      "nombre": "Caney (uni)",
+      "disponible": true,
+      "seccion_id": "copas-promo",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 450
+    },
+    {
+      "id": 170,
+      "orden": 60,
+      "nombre": "Puerto de Indias Pink",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 215,
+      "orden": 60,
+      "nombre": "Nouaison",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 233,
+      "orden": 63,
+      "nombre": "Churro",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 50
+    },
+    {
+      "id": 70,
+      "orden": 70,
+      "nombre": "Jarra",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 350
+    },
+    {
+      "id": 163,
+      "orden": 70,
+      "nombre": "100 Pipers (uni)",
+      "disponible": true,
+      "seccion_id": "copas-promo",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 450
+    },
+    {
+      "id": 171,
+      "orden": 70,
+      "nombre": "Rives Pink",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 192,
+      "orden": 70,
+      "nombre": "Ish Limão",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 216,
+      "orden": 70,
+      "nombre": "Oxley",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 234,
+      "orden": 73,
+      "nombre": "Donut",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "cafeteria",
+      "pide_refresco": false,
+      "precio_centimos": 150
+    },
+    {
+      "id": 21,
+      "orden": 80,
+      "nombre": "Tercio",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Estrella — también sin alcohol y sin gluten",
+      "recomendado": false,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 300
+    },
+    {
+      "id": 75,
+      "orden": 80,
+      "nombre": "Sandwich",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "pinchos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 164,
+      "orden": 80,
+      "nombre": "DYC (uni)",
+      "disponible": true,
+      "seccion_id": "copas-promo",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 450
+    },
+    {
+      "id": 172,
+      "orden": 80,
+      "nombre": "Rives Special",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 193,
+      "orden": 80,
+      "nombre": "Jinzu",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 217,
+      "orden": 80,
+      "nombre": "Santamanía",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 22,
+      "orden": 90,
+      "nombre": "Premium IPA",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Baskeland",
+      "recomendado": true,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 350
+    },
+    {
+      "id": 24,
+      "orden": 90,
+      "nombre": "Seagram's",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 76,
+      "orden": 90,
+      "nombre": "Empanadas",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "pinchos",
+      "pide_refresco": false,
+      "precio_centimos": 250
+    },
+    {
+      "id": 165,
+      "orden": 90,
+      "nombre": "White Label (uni)",
+      "disponible": true,
+      "seccion_id": "copas-promo",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 450
+    },
+    {
+      "id": 194,
+      "orden": 90,
+      "nombre": "Jodhpur",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 218,
+      "orden": 90,
+      "nombre": "Tanqueray Ten",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 23,
+      "orden": 100,
+      "nombre": "Radler",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Blemon",
+      "recomendado": false,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 300
+    },
+    {
+      "id": 77,
+      "orden": 100,
+      "nombre": "Huevos rotos",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "pinchos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 166,
+      "orden": 100,
+      "nombre": "William Lawson's (uni)",
+      "disponible": true,
+      "seccion_id": "copas-promo",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 450
+    },
+    {
+      "id": 173,
+      "orden": 100,
+      "nombre": "Tann's",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 195,
+      "orden": 100,
+      "nombre": "Magellan",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 219,
+      "orden": 100,
+      "nombre": "The London Nº1",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 28,
+      "orden": 110,
+      "nombre": "Tanqueray",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 78,
+      "orden": 110,
+      "nombre": "Patatas bravas",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "pinchos",
+      "pide_refresco": false,
+      "precio_centimos": 150
+    },
+    {
+      "id": 196,
+      "orden": 110,
+      "nombre": "Master's",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 220,
+      "orden": 110,
+      "nombre": "Zacapa",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 224,
+      "orden": 110,
+      "nombre": "Quinto Mahou",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "cervezas",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 46,
+      "orden": 120,
+      "nombre": "Glenfiddich",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 79,
+      "orden": 120,
+      "nombre": "Tosta de jamon",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "pinchos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 174,
+      "orden": 120,
+      "nombre": "Tanqueray Sevilla",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 197,
+      "orden": 120,
+      "nombre": "MOM",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 175,
+      "orden": 130,
+      "nombre": "Zeeland",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 198,
+      "orden": 130,
+      "nombre": "Plymouth",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 221,
+      "orden": 130,
+      "nombre": "Glengoyne",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 229,
+      "orden": 130,
+      "nombre": "chichas",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": null,
+      "recomendado": false,
+      "categoria_id": "pinchos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 27,
+      "orden": 140,
+      "nombre": "Puerto de Indias",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 35,
+      "orden": 140,
+      "nombre": "Arehucas",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 222,
+      "orden": 140,
+      "nombre": "Knockando",
+      "disponible": true,
+      "seccion_id": "copas-deluxe",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 1000
+    },
+    {
+      "id": 235,
+      "orden": 140,
+      "nombre": "Morro",
+      "disponible": true,
+      "seccion_id": null,
+      "descripcion": "Ración de 5 nuggets de morro rebozado",
+      "recomendado": false,
+      "categoria_id": "pinchos",
+      "pide_refresco": false,
+      "precio_centimos": 200
+    },
+    {
+      "id": 34,
+      "orden": 150,
+      "nombre": "Bacardi Carta Blanca",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 199,
+      "orden": 150,
+      "nombre": "Saffron",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 31,
+      "orden": 160,
+      "nombre": "Barceló",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 200,
+      "orden": 160,
+      "nombre": "Sipsmith",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 32,
+      "orden": 170,
+      "nombre": "Brugal",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 201,
+      "orden": 170,
+      "nombre": "Wint & Lila",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 176,
+      "orden": 180,
+      "nombre": "Cachaça",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 202,
+      "orden": 180,
+      "nombre": "Wint & Lila Sevilla",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ginebra",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 33,
+      "orden": 190,
+      "nombre": "Cacique",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 203,
+      "orden": 190,
+      "nombre": "Cacique 500",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 177,
+      "orden": 200,
+      "nombre": "Caney",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 204,
+      "orden": 200,
+      "nombre": "Matusalem",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 36,
+      "orden": 210,
+      "nombre": "Capitán Morgan",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 205,
+      "orden": 210,
+      "nombre": "Ballantine's 12",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 44,
+      "orden": 220,
+      "nombre": "Black Label",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 178,
+      "orden": 220,
+      "nombre": "Havana 3",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 179,
+      "orden": 230,
+      "nombre": "Legendario 7",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 206,
+      "orden": 230,
+      "nombre": "Cardhu",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 180,
+      "orden": 240,
+      "nombre": "Legendario Elixir",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 207,
+      "orden": 240,
+      "nombre": "Dimple 15",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 43,
+      "orden": 250,
+      "nombre": "DYC 8 años",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 181,
+      "orden": 250,
+      "nombre": "Legendario Rose",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 45,
+      "orden": 260,
+      "nombre": "Gentleman Jack",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 182,
+      "orden": 260,
+      "nombre": "Pampero",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Ron",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 183,
+      "orden": 270,
+      "nombre": "100 Pipers",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 208,
+      "orden": 270,
+      "nombre": "Lang's",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 40,
+      "orden": 280,
+      "nombre": "Ballantine's",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 209,
+      "orden": 280,
+      "nombre": "Old Virginia",
+      "disponible": true,
+      "seccion_id": "copas-premium",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 800
+    },
+    {
+      "id": 41,
+      "orden": 290,
+      "nombre": "Cutty Sark",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 39,
+      "orden": 300,
+      "nombre": "DYC",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 184,
+      "orden": 310,
+      "nombre": "Four Roses",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 42,
+      "orden": 320,
+      "nombre": "JB",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 185,
+      "orden": 330,
+      "nombre": "Jim Beam",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 38,
+      "orden": 340,
+      "nombre": "Red Label",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 186,
+      "orden": 350,
+      "nombre": "Tullamore Dew",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 37,
+      "orden": 360,
+      "nombre": "White Label",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    },
+    {
+      "id": 187,
+      "orden": 370,
+      "nombre": "William Lawson's",
+      "disponible": true,
+      "seccion_id": "copas-estandar",
+      "descripcion": "Whisky",
+      "recomendado": false,
+      "categoria_id": "copas",
+      "pide_refresco": true,
+      "precio_centimos": 700
+    }
+  ],
+  "refrescos": [
+    {
+      "id": 1,
+      "orden": 10,
+      "nombre": "Coca Cola",
+      "suplemento_centimos": 0
+    },
+    {
+      "id": 2,
+      "orden": 20,
+      "nombre": "Coca Cola Zero Zero",
+      "suplemento_centimos": 0
+    },
+    {
+      "id": 3,
+      "orden": 30,
+      "nombre": "Coca Cola Zero",
+      "suplemento_centimos": 0
+    },
+    {
+      "id": 4,
+      "orden": 40,
+      "nombre": "Fanta Limon",
+      "suplemento_centimos": 0
+    },
+    {
+      "id": 5,
+      "orden": 50,
+      "nombre": "Fanta Naranja",
+      "suplemento_centimos": 0
+    }
+  ],
+  "secciones": [
+    {
+      "id": "copas-promo",
+      "orden": 0,
+      "nombre": "Promo universitaria",
+      "subtitulo": "De jueves a domingo, de 18:00 a 23:00 · 60 ml + refresco de litro",
+      "categoria_id": "copas"
+    },
+    {
+      "id": "copas-estandar",
+      "orden": 1,
+      "nombre": "Estándar",
+      "subtitulo": "Solas o con tónica/refresco",
+      "categoria_id": "copas"
+    },
+    {
+      "id": "copas-premium",
+      "orden": 2,
+      "nombre": "Premium",
+      "subtitulo": "Solas o con tónica/refresco",
+      "categoria_id": "copas"
+    },
+    {
+      "id": "copas-deluxe",
+      "orden": 3,
+      "nombre": "Deluxe",
+      "subtitulo": "Solas o con tónica/refresco",
+      "categoria_id": "copas"
+    },
+    {
+      "id": "copas-sin-alcohol",
+      "orden": 4,
+      "nombre": "Sin alcohol",
+      "subtitulo": null,
+      "categoria_id": "copas"
+    },
+    {
+      "id": "copas-otros",
+      "orden": 5,
+      "nombre": "Otros",
+      "subtitulo": null,
+      "categoria_id": "copas"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "cafeteria",
+      "orden": 0,
+      "nombre": "Cafetería"
+    },
+    {
+      "id": "pinchos",
+      "orden": 1,
+      "nombre": "Pinchos"
+    },
+    {
+      "id": "montaditos",
+      "orden": 2,
+      "nombre": "Montaditos"
+    },
+    {
+      "id": "cervezas",
+      "orden": 3,
+      "nombre": "Cervezas"
+    },
+    {
+      "id": "copas",
+      "orden": 4,
+      "nombre": "Copas"
+    },
+    {
+      "id": "vinos",
+      "orden": 5,
+      "nombre": "Vinos"
+    },
+    {
+      "id": "refrescos",
+      "orden": 6,
+      "nombre": "Refrescos"
+    }
+  ],
+  "generado_at": "2026-12-31T17:01:11.417035+00:00"
+}
